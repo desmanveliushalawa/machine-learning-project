@@ -1,0 +1,6 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn Probability,Predicted Churn
+0001-A,Female,0,Yes,No,1,Yes,No,Fiber optic,No,No,Yes,No,Yes,Yes,Month-to-month,Yes,Electronic check,89.95,89.95,0.765,1
+0002-B,Male,1,No,No,24,No,No phone service,DSL,Yes,Yes,No,No,No,Yes,One year,No,Bank transfer (automatic),45.5,1020.15,0.15,0
+0003-C,Female,0,Yes,Yes,5,Yes,Yes,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,29.75,149.2,0.135,0
+0004-D,Male,0,No,No,48,Yes,No,Fiber optic,No,Yes,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),99.6,4860.0,0.065,0
+0005-E,Female,1,Yes,Yes,12,Yes,Yes,DSL,Yes,No,No,No,Yes,Yes,One year,Yes,Mailed check,70.3,880.45,0.22,0

@@ -1,0 +1,36 @@
+import time
+import sys
+
+# Lirik lagu dengan "Desi"
+lyrics = [
+    "Desi",
+    "Ingin rasa hati berbisik",
+    "Untuk melepas keresahan",
+    "Dirimu",
+    "O Desi",
+    "Bukan kuingin mengganggumu",
+    "Tapi apa arti merindu",
+    "Selalu (ow)",
+    "Walau mentari terbit di utara",
+    "Hatiku hanya untukmu",
+    "Ada hati yang termanis dan penuh cinta",
+    "Tentu saja kan kubalas seisi jiwa",
+    "Tiada lagi",
+    "Tiada lagi yang ganggu kita",
+    "Ini kesungguhan",
+    "Sungguh aku sayang kamu"
+]
+
+# Fungsi dengan jeda lebih lama
+def tampilkan_lirik_mesin_tik(lirik_list, delay_per_char=0.1, delay_per_line=2.5):
+    print("🎶 Menampilkan Lirik Lagu untuk Desi 🎶\n")
+    for baris in lirik_list:
+        for huruf in baris:
+            sys.stdout.write(huruf)
+            sys.stdout.flush()
+            time.sleep(delay_per_char)
+        print()
+        time.sleep(delay_per_line)
+
+# Jalankan fungsi
+tampilkan_lirik_mesin_tik(lyrics)
